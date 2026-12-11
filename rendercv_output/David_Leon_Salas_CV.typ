@@ -161,7 +161,7 @@ Software Engineer specializing in #strong[Python] and #strong[Java] backend deve
 
     - Designed and deployed odin-api, a #strong[Flask] service with an #strong[OpenAPI] contract, JWT auth and #strong[pytest] contract tests, connected it to PROFILE 7 on #strong[AWS] (ECS, CloudFront, #strong[Terraform]), and wrote its technical documentation.
 
-    - Integrated Stripe payments and designed data models with the business team for FixNow, an on-demand repair services marketplace (#strong[Java]\/Quarkus, #strong[Kubernetes] on #strong[GCP]).
+    - Integrated Peiix payments and designed data models with the business team for FixNow, an on-demand repair services marketplace (#strong[Java]\/Quarkus, #strong[Kubernetes] on #strong[GCP]).
 
   ],
 )
@@ -210,7 +210,7 @@ Software Engineer specializing in #strong[Python] and #strong[Java] backend deve
 
 #regular-entry(
   [
-    #strong[#strong[Python] Backend Developer Intern]
+    #strong[#emph[#sym.ast.basic#h(0pt, weak: true) Python]#sym.ast.basic Backend Developer Intern]
 
     #emph[NeoDigital]
 
@@ -260,6 +260,8 @@ Software Engineer specializing in #strong[Python] and #strong[Java] backend deve
 
 == Certifications
 
+#strong[GitHub]: #strong[GitHub] Foundations, GH-900 (Dec 2026)
+
 #strong[Google Cloud:] Building Scalable #strong[Java] Microservices with #strong[Spring Boot] and Spring Cloud (Sep 2026)
 
-#strong[#strong[MongoDB]:] Core Concepts & Architecture; Reliability & Availability (Sep 2026). #strong[IBM:] AI Applications with #strong[Python] and #strong[Flask] (May 2025)
+#strong[MongoDB]: Core Concepts & Architecture; Reliability & Availability (Sep 2026) · #strong[IBM:] AI Applications with #strong[Python] and #strong[Flask] (May 2025)

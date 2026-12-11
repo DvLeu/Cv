@@ -45,7 +45,7 @@ Software Engineer specializing in **Python** and **Java** backend development, w
 
 - Designed and deployed odin-api, a **Flask** service with an **OpenAPI** contract, JWT auth and **pytest** contract tests, connected it to PROFILE 7 on **AWS** (ECS, CloudFront, **Terraform**), and wrote its technical documentation.
 
-- Integrated Stripe payments and designed data models with the business team for FixNow, an on-demand repair services marketplace (**Java**/Quarkus, **Kubernetes** on **GCP**).
+- Integrated Peiix payments and designed data models with the business team for FixNow, an on-demand repair services marketplace (**Java**/Quarkus, **Kubernetes** on **GCP**).
 
 
 
@@ -112,6 +112,8 @@ Software Engineer specializing in **Python** and **Java** backend development, w
 **AI & ML:** Claude Code, Codex, Ollama, OpenAI API, scikit-learn, **KNN**, Decision Trees, Naive Bayes
 
 # Certifications
+**GitHub**: **GitHub** Foundations, GH-900 (Dec 2026)
+
 **Google Cloud:** Building Scalable **Java** Microservices with **Spring Boot** and Spring Cloud (Sep 2026)
 
-****MongoDB**:** Core Concepts & Architecture; Reliability & Availability (Sep 2026). **IBM:** AI Applications with **Python** and **Flask** (May 2025)
+**MongoDB**: Core Concepts & Architecture; Reliability & Availability (Sep 2026) · **IBM:** AI Applications with **Python** and **Flask** (May 2025)
